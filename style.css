@@ -1,0 +1,134 @@
+/* Colors used across the whole site */
+:root {
+  --cream: #fdf6ec;
+  --peach: #fbe0cc;
+  --brown: #43302b;
+  --white: #fffdf9;
+  --rust: #a3401f;
+}
+
+/* Count padding as part of an element's width */
+* {
+  box-sizing: border-box;
+}
+
+/* The whole page */
+body {
+  margin: 0;
+  background-color: var(--cream);
+  color: var(--brown);
+  font-family: Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* Keep the content centered and not too wide */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Intro */
+#intro {
+  background-color: var(--peach);
+  border-radius: 24px;
+  padding: 48px 32px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+#intro p {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+#intro img {
+  display: block;
+  margin-bottom: 24px;
+  border-radius: 50%;
+}
+
+/* Shared by every section */
+section {
+  margin-bottom: 48px;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+/* About */
+#about p {
+  margin: 0 0 16px;
+}
+
+/* Links */
+a {
+  color: var(--rust);
+}
+
+/* Projects */
+.card {
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.card p {
+  margin: 0 0 12px;
+}
+
+.card .tools {
+  color: var(--rust);
+  font-size: 0.875rem;
+}
+
+/* Skills */
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-list li {
+  background-color: var(--peach);
+  border-radius: 20px;
+  padding: 8px 16px;
+}
+
+/* Contact */
+.contact-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-list li {
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+/* Menu */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 24px 0;
+}
