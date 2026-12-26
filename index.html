@@ -24,6 +24,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
         <a class="button button-small" href="https://github.com/shashank1615">GitHub</a>
@@ -42,6 +43,7 @@
             Shashank Reddy <span class="green">Yadavally</span>
           </h1>
           <p class="role">Programmer exploring Machine Learning</p>
+          <p class="intro">Incoming master's student at the University of Central Missouri</p>
           <p class="intro">I'm a computer science graduate student.</p>
           <div class="button-row">
             <a class="button" href="#projects">View My Work <span aria-hidden="true">&rarr;</span></a>
@@ -160,8 +162,45 @@
       </div>
     </section>
 
+    <!-- Education -->
+    <section class="section section-grey" id="education">
+      <div class="container">
+        <p class="eyebrow">Where I've studied</p>
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li class="job">
+            <div class="card job-card reveal">
+              <h3>Master of Science in Computer Science</h3>
+              <p class="job-info">University of Central Missouri | Warrensburg, MO</p>
+              <p class="job-date">Starting January 2027</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="card job-card reveal">
+              <h3>Bachelor of Science in Computer Science</h3>
+              <p class="job-info">University of Central Missouri | Warrensburg, MO</p>
+              <p class="job-date">Graduated December 2025</p>
+              <ul class="job-points">
+                <li>Completed the final three semesters at UCM through an international cohort transfer program</li>
+              </ul>
+            </div>
+          </li>
+          <li class="job">
+            <div class="card job-card reveal">
+              <h3>Undergraduate studies in Computer Science</h3>
+              <p class="job-info">SR International Institute of Technology | Hyderabad, India</p>
+              <p class="job-date">2021 – 2024</p>
+              <ul class="job-points">
+                <li>Completed three years of study before transferring to UCM</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
     <!-- About -->
-    <section class="section section-grey" id="about">
+    <section class="section" id="about">
       <div class="container about-grid">
         <div class="about-visual">
           <ul class="highlights">
@@ -181,7 +220,7 @@
     </section>
 
     <!-- Projects -->
-    <section class="section" id="projects">
+    <section class="section section-grey" id="projects">
       <div class="container">
         <div class="projects-top">
           <div>
@@ -193,29 +232,33 @@
         <div class="project-grid">
 
           <article class="card project reveal">
-            <!-- To add a screenshot, replace this div with:
-                 <img class="project-image" src="asteroids.png" alt="Describe the screenshot"> -->
-            <div class="project-image">Screenshot coming soon</div>
+            <img class="project-image" src="asteroids.png" alt="Asteroids Game: a small triangular ship firing shots among circular asteroids of three sizes on a black background" width="1280" height="720">
             <div class="project-body">
-              <h3>Asteroids Game</h3>
+              <h3><a class="card-link" href="asteroids.html">Asteroids Game</a></h3>
               <p>A playable version of the arcade classic. You fly a ship, shoot asteroids, and dodge the pieces as they split into smaller, faster ones. I worked with object-oriented design, vector movement, collision detection and a 60 FPS game loop.</p>
               <ul class="tags" aria-label="Tools used">
                 <li>Python</li>
                 <li>Pygame</li>
               </ul>
-              <a class="button button-outline" href="https://github.com/shashank1615/Asteroids-Game">View Asteroids Game on GitHub</a>
+              <div class="project-buttons">
+                <a class="button" href="asteroids.html">Play Asteroids Game</a>
+                <a class="button button-outline" href="https://github.com/shashank1615/Asteroids-Game">View Asteroids Game on GitHub</a>
+              </div>
             </div>
           </article>
 
           <article class="card project reveal">
-            <div class="project-image">Screenshot coming soon</div>
+            <img class="project-image" src="bookbot.png" alt="BookBot in a terminal, showing 75,767 total words in Frankenstein and its letters ranked by count, starting with e, t and a" width="1280" height="720">
             <div class="project-body">
-              <h3>BookBot</h3>
+              <h3><a class="card-link" href="bookbot.html">BookBot</a></h3>
               <p>A command-line tool that analyzes a book's text, counting its words and ranking how often each letter appears. It was my first Boot.dev project.</p>
               <ul class="tags" aria-label="Tools used">
                 <li>Python</li>
               </ul>
-              <a class="button button-outline" href="https://github.com/shashank1615/workspace/tree/main/bookbot">View BookBot on GitHub</a>
+              <div class="project-buttons">
+                <a class="button" href="bookbot.html">Try BookBot</a>
+                <a class="button button-outline" href="https://github.com/shashank1615/workspace/tree/main/bookbot">View BookBot on GitHub</a>
+              </div>
             </div>
           </article>
 

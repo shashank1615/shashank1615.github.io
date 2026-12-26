@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play Asteroids Game | Shashank Reddy Yadavally</title>
+  <meta name="description" content="Play Asteroids Game in your browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="demos/demos.css">
+  <script src="demos/python.js" defer></script>
+  <script src="demos/asteroids-code.js" defer></script>
+  <script src="demos/asteroids.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="site-name" href="index.html">Shashank Reddy Yadavally</a>
+      <a class="text-link" href="index.html#projects"><span aria-hidden="true">&larr;</span> Back to projects</a>
+    </div>
+  </header>
+
+  <main class="container demo">
+    <h1>Asteroids Game</h1>
+    <p>Shoot the asteroids and don't let them hit your ship.</p>
+
+    <div class="game">
+      <canvas id="canvas" width="1280" height="720" tabindex="0" aria-label="Asteroids Game. Use W, A, S, D or the arrow keys to fly and Space to shoot."></canvas>
+      <div class="game-cover" id="cover">
+        <p id="status" role="status">The first start can take a little while, because your browser has to download Python.</p>
+        <button class="button" id="play" type="button">Play</button>
+      </div>
+    </div>
+
+    <div class="touch-controls" aria-label="Touch controls" role="group">
+      <button type="button" data-key="KeyA" aria-label="Turn left">&#8634;</button>
+      <button type="button" data-key="KeyD" aria-label="Turn right">&#8635;</button>
+      <button type="button" data-key="KeyW" aria-label="Fly forward">&uarr;</button>
+      <button type="button" data-key="KeyS" aria-label="Fly backward">&darr;</button>
+      <button type="button" data-key="Space">Fire</button>
+    </div>
+
+    <h2>Controls</h2>
+    <ul class="controls">
+      <li><kbd>W</kbd> or <kbd>&uarr;</kbd> Fly forward</li>
+      <li><kbd>S</kbd> or <kbd>&darr;</kbd> Fly backward</li>
+      <li><kbd>A</kbd> or <kbd>&larr;</kbd> Turn left</li>
+      <li><kbd>D</kbd> or <kbd>&rarr;</kbd> Turn right</li>
+      <li><kbd>Space</kbd> Shoot</li>
+    </ul>
+    <p><a href="https://github.com/shashank1615/Asteroids-Game">View Asteroids Game on GitHub</a></p>
+  </main>
+</body>
+</html>
