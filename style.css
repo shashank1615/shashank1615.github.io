@@ -1,14 +1,12 @@
 /* ---------- Colors and fonts used across the site ---------- */
 :root {
-  --green: #3a6e60;
-  --green-dark: #2d574c;
-  --green-soft: #a9cbbd;
-  --green-pale: #e4f0eb;
-  --deep: #1f3a36;
+  --red: #cf202e;
+  --red-dark: #a51823;
+  --black: #000000;
   --heading: #111827;
   --text: #4b5563;
-  --line: #e2e9e6;
-  --grey: #f4f8f6;
+  --line: #cbccc9;
+  --grey: #f5f5f5;
   --white: #ffffff;
   --shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
   --heading-font: Montserrat, Arial, sans-serif;
@@ -23,8 +21,9 @@
 }
 
 html {
-  /* Stops the sticky header from covering a section's heading */
-  scroll-padding-top: 72px;
+  /* Menu links stop just below the sticky header, with the
+     horseshoe divider tucked behind it */
+  scroll-padding-top: 52px;
 }
 
 body {
@@ -70,11 +69,11 @@ img {
 }
 
 a {
-  color: var(--green);
+  color: var(--red);
 }
 
 :focus-visible {
-  outline: 3px solid var(--green);
+  outline: 3px solid var(--red);
   outline-offset: 3px;
 }
 
@@ -97,8 +96,8 @@ a {
   background-color: var(--grey);
 }
 
-.green {
-  color: var(--green);
+.accent {
+  color: var(--red);
 }
 
 /* Hidden until a keyboard user presses Tab */
@@ -119,7 +118,7 @@ a {
 .eyebrow {
   display: block;
   margin-bottom: 8px;
-  color: var(--green);
+  color: var(--red);
   font-family: var(--body-font);
   font-size: 0.875rem;
   font-weight: 600;
@@ -139,9 +138,9 @@ a {
   font-size: 1rem;
   line-height: inherit;
   cursor: pointer;
-  border: 1px solid var(--green);
+  border: 1px solid var(--red);
   border-radius: 999px;
-  background-color: var(--green);
+  background-color: var(--red);
   color: var(--white);
   font-weight: 600;
   text-align: center;
@@ -149,8 +148,8 @@ a {
 }
 
 .button:hover {
-  border-color: var(--green-dark);
-  background-color: var(--green-dark);
+  border-color: var(--red-dark);
+  background-color: var(--red-dark);
 }
 
 .button-small {
@@ -159,12 +158,12 @@ a {
 
 .button-outline {
   background-color: var(--white);
-  color: var(--green);
+  color: var(--red);
 }
 
 .button-outline:hover {
-  background-color: var(--green-pale);
-  color: var(--green-dark);
+  background-color: var(--grey);
+  color: var(--red-dark);
 }
 
 .card {
@@ -193,8 +192,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 10;
-  border-bottom: 1px solid var(--line);
-  background-color: var(--white);
+  background-color: var(--black);
 }
 
 .header-row {
@@ -207,7 +205,7 @@ a {
 }
 
 .site-name {
-  color: var(--heading);
+  color: var(--white);
   font-family: var(--heading-font);
   font-weight: 700;
   text-decoration: none;
@@ -215,10 +213,20 @@ a {
 
 .site-name small {
   display: block;
-  color: var(--text);
+  color: var(--line);
   font-family: var(--body-font);
   font-size: 0.8125rem;
   font-weight: 400;
+}
+
+/* On black, links and outlines are white so they stay easy to see */
+.site-header .text-link {
+  color: var(--white);
+}
+
+.site-header :focus-visible,
+.site-footer :focus-visible {
+  outline-color: var(--white);
 }
 
 .menu {
@@ -230,7 +238,7 @@ a {
 
 .menu a:not(.button) {
   padding: 8px 0;
-  color: var(--text);
+  color: var(--line);
   font-weight: 500;
   text-decoration: none;
 }
@@ -238,13 +246,14 @@ a {
 /* script.js marks the section you are looking at */
 .menu a[aria-current] {
   text-decoration: underline;
-  text-decoration-thickness: 2px;
+  text-decoration-color: var(--red);
+  text-decoration-thickness: 3px;
   text-underline-offset: 8px;
 }
 
 .menu a:not(.button)[aria-current],
 .menu a:not(.button):hover {
-  color: var(--green);
+  color: var(--white);
 }
 
 .menu-button {
@@ -253,8 +262,8 @@ a {
   padding: 8px 20px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background-color: var(--white);
-  color: var(--heading);
+  background-color: var(--black);
+  color: var(--white);
   font: inherit;
   font-weight: 600;
   cursor: pointer;
@@ -264,7 +273,7 @@ a {
 .hero {
   overflow: hidden;
   padding-top: 40px;
-  background: linear-gradient(120deg, var(--white), var(--green-pale));
+  background: linear-gradient(120deg, var(--white), var(--grey));
 }
 
 .hero-grid {
@@ -331,7 +340,7 @@ h1 {
 }
 
 .social a:hover {
-  color: var(--green);
+  color: var(--red);
 }
 
 .social svg {
@@ -351,7 +360,7 @@ h1 {
   left: 0;
   width: 100%;
   height: 90%;
-  fill: var(--green-soft);
+  fill: var(--red);
 }
 
 .portrait img {
@@ -364,7 +373,7 @@ h1 {
   grid-area: note;
   align-self: start;
   margin-top: 72px;
-  color: var(--green);
+  color: var(--red);
   font-family: Caveat, cursive;
   font-size: 2.125rem;
   font-weight: 600;
@@ -396,9 +405,9 @@ h1 {
   margin-bottom: 20px;
   padding: 12px;
   border-radius: 16px;
-  background-color: var(--green-pale);
+  background-color: var(--grey);
   fill: none;
-  stroke: var(--green);
+  stroke: var(--red);
   stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -428,7 +437,7 @@ h1 {
   bottom: -34px;
   left: 9px;
   width: 2px;
-  background-color: var(--green-soft);
+  background-color: var(--line);
 }
 
 .job:last-child {
@@ -439,7 +448,7 @@ h1 {
   display: none;
 }
 
-/* The green marker */
+/* The red marker */
 .job::after {
   content: "";
   position: absolute;
@@ -447,9 +456,9 @@ h1 {
   left: 0;
   width: 20px;
   height: 20px;
-  border: 4px solid var(--green-pale);
+  border: 4px solid var(--line);
   border-radius: 50%;
-  background-color: var(--green);
+  background-color: var(--red);
 }
 
 .job-card {
@@ -458,7 +467,7 @@ h1 {
 
 .job-info {
   margin-top: 6px;
-  color: var(--green);
+  color: var(--red);
   font-weight: 500;
 }
 
@@ -476,6 +485,67 @@ h1 {
   margin-top: 6px;
 }
 
+.badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background-color: var(--red);
+  color: var(--white);
+  font-family: var(--body-font);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+/* ---------- Horseshoe dividers ---------- */
+/* Sits on the line where two sections meet, without taking up space */
+.divider {
+  position: relative;
+  z-index: 1;
+  height: 0;
+}
+
+.horseshoe {
+  position: absolute;
+  top: -22px;
+  left: calc(50% - 22px);
+  width: 44px;
+  height: 44px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background-color: var(--white);
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- Quote band ---------- */
+.quote-band {
+  margin: 0;
+  padding: 56px 0;
+  background-color: var(--red);
+  color: var(--white);
+  text-align: center;
+}
+
+.quote-band blockquote {
+  margin: 0;
+  font-family: var(--heading-font);
+  font-size: clamp(1.375rem, 3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.quote-band figcaption {
+  margin-top: 12px;
+}
+
 /* ---------- About ---------- */
 .about-grid {
   display: grid;
@@ -486,6 +556,11 @@ h1 {
 
 .about-text p + p {
   margin-top: 16px;
+}
+
+.hobbies-title {
+  margin: 28px 0 12px;
+  font-size: 1rem;
 }
 
 /* Two overlapping soft shapes behind the highlight cards */
@@ -505,13 +580,13 @@ h1 {
 .about-visual::before {
   inset: 0 48px 0 0;
   border-radius: 120px 48px 96px 48px;
-  background-color: var(--green-pale);
+  background-color: var(--grey);
 }
 
 .about-visual::after {
   inset: 72px 0 40px 45%;
   border-radius: 48px 120px 48px 96px;
-  background-color: var(--green-soft);
+  background-color: var(--red);
 }
 
 .highlights {
@@ -611,7 +686,7 @@ h1 {
   overflow: hidden;
   padding: 64px clamp(32px, 12vw, 140px);
   border-radius: 32px;
-  background-color: var(--deep);
+  background-color: var(--black);
   color: var(--white);
 }
 
@@ -629,26 +704,14 @@ h1 {
 }
 
 .banner .eyebrow {
-  color: var(--green-soft);
-}
-
-.button-light {
-  border-color: var(--white);
-  background-color: var(--white);
-  color: var(--deep);
-}
-
-.button-light:hover {
-  border-color: var(--green-pale);
-  background-color: var(--green-pale);
-  color: var(--deep);
+  color: var(--line);
 }
 
 .banner :focus-visible {
   outline-color: var(--white);
 }
 
-/* The two green shapes in the corners */
+/* The two red shapes in the corners */
 .banner::before,
 .banner::after {
   content: "";
@@ -662,19 +725,20 @@ h1 {
 .banner::before {
   top: -130px;
   left: -110px;
-  background-color: var(--green);
+  background-color: var(--red);
 }
 
 .banner::after {
   right: -110px;
   bottom: -130px;
-  background-color: var(--green-soft);
+  background-color: var(--red-dark);
 }
 
 /* ---------- Footer ---------- */
 .site-footer {
   padding: 32px 0;
-  border-top: 1px solid var(--line);
+  background-color: var(--black);
+  color: var(--white);
 }
 
 .footer-row,
@@ -686,8 +750,11 @@ h1 {
 }
 
 .footer-row p {
-  color: var(--heading);
   font-weight: 600;
+}
+
+.site-footer a {
+  color: var(--white);
 }
 
 /* ---------- Smaller laptops ---------- */
@@ -802,6 +869,12 @@ h1 {
     padding: 20px;
   }
 
+  /* The badge goes on its own line under the degree */
+  .badge {
+    display: table;
+    margin: 8px 0 0;
+  }
+
   .button {
     padding-right: 18px;
     padding-left: 18px;
@@ -811,4 +884,23 @@ h1 {
     top: -150px;
     left: -130px;
   }
+}
+
+/* ---------- 404 page ---------- */
+.not-found {
+  padding: 96px 24px;
+  text-align: center;
+}
+
+.not-found .horseshoe {
+  position: static;
+  width: 88px;
+  height: 88px;
+  padding: 20px;
+}
+
+.not-found h1 {
+  margin: 24px 0 32px;
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  line-height: 1.2;
 }

@@ -40,7 +40,7 @@
 
 .game canvas:focus-visible {
   outline-offset: -3px;
-  outline-color: var(--green-soft);
+  outline-color: var(--white);
 }
 
 .game-cover {
@@ -97,7 +97,7 @@ kbd {
   padding: 0;
   border: 0;
   border-radius: 16px;
-  background-color: var(--green);
+  background-color: var(--red);
   color: var(--white);
   font: inherit;
   font-size: 1.25rem;
@@ -109,7 +109,7 @@ kbd {
 }
 
 .touch-controls button:active {
-  background-color: var(--green-dark);
+  background-color: var(--red-dark);
 }
 
 @media (any-pointer: coarse) {
@@ -155,7 +155,7 @@ textarea {
 }
 
 .file-button:focus-within {
-  outline: 3px solid var(--green);
+  outline: 3px solid var(--red);
   outline-offset: 3px;
 }
 
